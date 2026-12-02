@@ -19,11 +19,11 @@ LabVIEW 2027
 
 ### Running the custom device
 
-- [VeriStand 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 and later are built on .NET Core)
+- [VeriStand 2027](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 is .NET Core based)
 
 ### Developing or building from source
 
-- [LabVIEW 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
+- [LabVIEW 2027](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
 - [LabVIEW Real-Time Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-real-time-module.html)
 - [LabVIEW FPGA Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-fpga-module.html)
 - [NI R Series Multifunction RIO](https://www.ni.com/en-us/support/downloads/drivers/download.ni-r-series-multifunction-rio.html)
