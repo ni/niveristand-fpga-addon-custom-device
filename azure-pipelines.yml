@@ -112,4 +112,4 @@ stages:
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\fpga_addon_custom_device'
-    repoName: 'niveristand-fpga-addon-custom-device'
+    repoName: 'fpga_addon_custom_device'
