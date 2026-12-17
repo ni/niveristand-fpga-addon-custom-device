@@ -103,10 +103,13 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+            - source: 'FPGA Addon/Linux_x64'
+              destination: 'FPGA Addon/Linux_x64'
 
     releaseVersion: '27.0.0'
     branch: $(BranchToBuild)
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\fpga_addon_custom_device'
-    repoName: 'niveristand-fpga-addon-custom-device'
+    repoName: 'fpga_addon_custom_device'
