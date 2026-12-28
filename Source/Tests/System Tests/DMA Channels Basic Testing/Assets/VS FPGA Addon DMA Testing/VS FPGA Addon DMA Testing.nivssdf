@@ -103,7 +103,10 @@
 						<U16>0</U16>
 					</Property>
 					<Property Name="Username">
-						<String>admin</String>
+						<String />
+					</Property>
+					<Property Name="Password">
+						<String />
 					</Property>
 				</Properties>
 				<Errors />
